@@ -29,6 +29,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- `mcp-pay-server`: invalid `HTTP_ADDR` startup errors now name `HTTP_ADDR` instead of `BIND_ADDR`, and `X402_FACILITATOR` is validated at startup as an `http://` or `https://` URL with a host.
+- `mcp-pay-server`: invalid `HTTP_ADDR` startup errors now name `HTTP_ADDR`, and `X402_FACILITATOR` is validated at startup as an `http://` or `https://` URL with a host.
 
 [Unreleased]: https://github.com/neul-labs/mcp-pay/commits/main
